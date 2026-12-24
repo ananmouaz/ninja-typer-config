@@ -3,12 +3,12 @@
   <channel>
     <title>Ninja Typer</title>
     <item>
-      <title>Ninja Typer 2.19.4</title>
-      <pubDate>Fri, 27 Nov 2026 11:37:48 +0000</pubDate>
-      <sparkle:version>245</sparkle:version>
-      <sparkle:shortVersionString>2.19.4</sparkle:shortVersionString>
+      <title>Ninja Typer 2.20.0</title>
+      <pubDate>Thu, 24 Dec 2026 17:40:42 +0000</pubDate>
+      <sparkle:version>247</sparkle:version>
+      <sparkle:shortVersionString>2.20.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ananmouaz/ninja-typer-config/releases/download/v2.19.4/NinjaTyper-2.19.4.dmg" sparkle:edSignature="eDUNNElAG3P+bVM7laS913sRFKTEa8fT/m+dY+gxzVz/hyYiJ47Vb8vezSN/O3lnEOQQwXFfPyeBUzFq+PvOAA==" length="36679327" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/ninja-typer-config/releases/download/v2.20.0/NinjaTyper-2.20.0.dmg" sparkle:edSignature="MTNSjm6mOjY3jVEis1w+HpQseWPKpzULUMbtE6tITqwYKVuBcXfL6va0yfeo2jMXHVfRbeqjuqj7/tJaUr8DDw==" length="37076329" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
